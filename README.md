@@ -1,5 +1,5 @@
-# InventoryManagementSystem::
-The Inventory Management System is a simple Java console application that helps manage products and suppliers.
+us# InventoryManagementSystem::
+The Inventory Management System is a simple Java console application that helps us to manage products and suppliers.
 It allows us to add, update, search, view, and delete products from the inventory.
 Suppliers can also be added and linked to products.
 
