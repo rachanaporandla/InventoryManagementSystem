@@ -19,9 +19,9 @@ public class Supplier {
     public String getAddress() {return address;}
     public  void display() {
         System.out.println("SupplierID: " + supplierID +
-                ", Name: " + name +
-                ", Contact: " + contact +
-                ", Email: " + email +
-                ", Address: " + address);
+                 ", Name: " + name +
+                 ", Contact: " + contact +
+                 ", Email: " + email +
+                 ", Address: " + address);
     }
 }

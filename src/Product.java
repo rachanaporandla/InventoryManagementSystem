@@ -30,6 +30,6 @@ public class Product {
                 ", Quantity: " + quantity +
                 ", Category: " + category +
                 ", SupplierID: " + supplierID);
-    }
+     }
     }
 

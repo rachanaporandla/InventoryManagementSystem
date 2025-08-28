@@ -1,4 +1,5 @@
 import java.util.*;
+
 public class InventoryManagementSystem {
     private final static Map<Integer, Supplier> suppliers = new HashMap<>();
     private final static Map<Integer, Product> products = new HashMap<>();
